@@ -1,0 +1,121 @@
+order_id;order_date;customer_id;category;city;status;quantity;unit_price;revenue
+1001;2026-04-13;C29;Casa;Fortaleza;concluido;3;412,21;1236,6299999999999
+1002;2026-08-03;C11;Casa;Fortaleza;concluido;4;619,38;2477,52
+1003;2026-05-30;C02;Eletronicos;Curitiba;concluido;4;154,96;619,84
+1004;2026-11-10;C22;Livros;Aracaju;concluido;3;70,98;212,94
+1005;2026-07-07;C16;Beleza;São Paulo;concluido;4;178,1;712,4
+1006;2026-05-11;C37;Casa;Recife;concluido;3;70,48;211,44
+1007;2026-03-30;C14;Roupas;Aracaju;concluido;2;233,16;466,32
+1008;2026-09-21;C35;Beleza;Salvador;concluido;4;218,84;875,36
+1009;2026-02-23;C42;Esportes;Curitiba;concluido;2;477,45;954,9
+1010;2026-06-11;C10;Beleza;Rio de Janeiro;concluído;4;111,64;446,56
+1011;2026-08-03;C40;Livros;Feira de Santana;concluido;4;66,03;264,12
+1012;2026-09-09;C45;Eletronicos;Salvador;concluido;1;1964,78;1964,78
+1013;2026-05-16;C24;Casa;São Paulo;concluído;3;684,24;2052,7200000000003
+1014;2026-09-18;C42;Roupas;Aracaju;cancelado;1;216,41;216,41
+1015;2026-02-02;C23;Beleza;Fortaleza;concluído;4;189,39;757,56
+1016;2026-02-04;C01;Casa;Belo Horizonte;canceled;3;661,02;1983,06
+1017;2026-08-06;C14;Casa;Aracaju;concluído;2;80,08;160,16
+1018;2026-06-28;C32;Eletronicos;Rio de Janeiro;concluído;4;2282,78;9131,12
+1019;2026-08-19;C45;Casa;Rio de Janeiro;cancelado;3;288,9;866,6999999999999
+1020;2026-03-27;C28;Roupas;Aracaju;concluido;4;266,01;1064,04
+1021;2026-02-13;C20;Beleza;Recife;cancelado;3;256,71;770,1299999999999
+1022;2026-10-10;C13;Eletronicos;São Paulo;concluido;4;1405,11;5620,44
+1023;2026-11-14;C37;Eletronicos;São Paulo;concluido;4;2365,84;9463,36
+1024;2026-06-09;C32;Eletronicos;Rio de Janeiro;concluido;1;746,7;746,7
+1025;2026-09-25;C39;Roupas;São Paulo;concluido;1;319,38;319,38
+1026;2026-07-06;C02;Roupas;Curitiba;concluido;4;294,77;1179,08
+1027;2026-05-06;C02;Livros;Curitiba;concluido;4;34,3;137,2
+1028;2026-07-03;C17;Beleza;Fortaleza;concluido;2;188,38;376,76
+1029;2026-08-28;C16;Eletronicos;Aracaju;concluido;2;1785,16;3570,32
+1030;2026-09-16;C20;Esportes;Rio de Janeiro;concluido;3;496,18;1488,54
+1031;2026-05-28;C32;Esportes;Aracaju;concluído;4;337,17;1348,68
+1032;2026-05-09;C11;Esportes;Aracaju;concluido;3;350,09;1050,27
+1033;2026-10-25;C35;Esportes;Aracaju;concluido;1;186,81;186,81
+1034;2026-10-31;C12;Livros;Belo Horizonte;cancelado;3;63,99;191,97
+1035;2026-04-09;C19;Casa;Rio de Janeiro;cancelado;4;761,34;3045,36
+1036;2026-04-26;C11;Eletronicos;Fortaleza;completed;4;1575,11;6300,44
+1037;2026-08-15;C25;Casa;Aracaju;concluido;4;301,24;1204,96
+1038;2026-07-13;C35;Livros;Aracaju;concluido;4;52,28;209,12
+1039;2026-10-04;C20;Casa;Salvador;concluido;4;134,0;536,0
+1040;2026-01-22;C30;Beleza;Curitiba;concluido;2;256,52;513,04
+1041;2026-01-27;C34;Livros;Salvador;concluído;4;124,38;497,52
+1042;2026-11-13;C19;Esportes;São Paulo;completed;4;151,53;606,12
+1043;2026-08-08;C30;Livros;Belo Horizonte;cancelado;4;26,78;107,12
+1044;2026-10-07;C29;Eletronicos;Belo Horizonte;concluído;4;2154,57;8618,28
+1045;2026-07-10;C21;Eletronicos;São Paulo;concluido;1;1077,52;1077,52
+1046;2026-02-23;C03;Beleza;Fortaleza;concluido;3;277,51;832,53
+1047;2026-05-07;C27;Roupas;Feira de Santana;concluido;4;236,68;946,72
+1048;2026-10-26;C39;Livros;Recife;concluido;2;124,71;249,42
+1049;2026-01-13;C07;Eletronicos;Rio de Janeiro;completed;1;316,71;316,71
+1050;2026-05-22;C12;Casa;Recife;concluido;2;134,25;268,5
+1051;2026-08-03;C22;Casa;Aracaju;concluido;2;286,37;572,74
+1052;2026-11-10;C22;Eletronicos;Rio de Janeiro;concluido;3;996,45;2989,3500000000004
+1053;2026-04-11;C33;Livros;Belo Horizonte;concluido;2;30,94;61,88
+1054;2026-12-16;C35;Esportes;Feira de Santana;concluido;2;77,38;154,76
+1055;2026-04-30;C19;Esportes;Recife;concluido;2;579,64;1159,28
+1056;2026-10-06;C09;Esportes;Belo Horizonte;concluido;2;140,26;280,52
+1057;2026-10-17;C32;Beleza;Curitiba;concluído;4;263,65;1054,6
+1058;2026-09-29;C39;Livros;Curitiba;concluído;3;53,49;160,47
+1059;2026-05-24;C37;Beleza;Aracaju;concluido;4;41,5;166,0
+1060;2026-04-04;C05;Esportes;Belo Horizonte;concluido;1;308,25;308,25
+1061;2026-01-23;C10;Beleza;Belo Horizonte;cancelado;4;123,65;494,6
+1062;2026-09-07;C19;Roupas;Salvador;concluido;1;89,81;89,81
+1063;2026-10-07;C16;Roupas;Salvador;cancelado;4;303,56;1214,24
+1064;2026-06-01;C12;Roupas;São Paulo;concluído;1;268,08;268,08
+1065;2026-04-11;C12;Casa;Salvador;canceled;2;223,28;446,56
+1066;2026-10-12;C13;Esportes;Feira de Santana;concluido;2;427,24;854,48
+1067;2026-12-03;C26;Livros;Feira de Santana;concluido;3;38,59;115,77000000000001
+1068;2026-04-24;C45;Casa;Fortaleza;concluído;1;824,39;824,39
+1069;2026-06-13;C10;Livros;Aracaju;concluído;3;138,91;416,73
+1070;2026-02-05;C18;Eletronicos;Recife;concluído;3;2337,28;7011,84
+1071;2026-02-06;C12;Eletronicos;Recife;completed;1;709,85;709,85
+1072;2026-10-13;C17;Eletronicos;Rio de Janeiro;completed;2;849,44;1698,88
+1073;2026-01-19;C36;Esportes;Aracaju;completed;1;229,03;229,03
+1074;2026-07-25;C31;Esportes;São Paulo;concluido;4;299,4;1197,6
+1075;2026-04-09;C12;Eletronicos;Rio de Janeiro;concluído;4;2373,56;9494,24
+1076;2026-05-24;C39;Livros;Belo Horizonte;concluido;3;139,53;418,59000000000003
+1077;2026-05-02;C05;Casa;Recife;concluido;3;152,48;457,43999999999994
+1078;2026-03-17;C09;Roupas;Salvador;concluido;3;162,18;486,54
+1079;2026-06-17;C42;Eletronicos;Feira de Santana;cancelado;2;341,17;682,34
+1080;2026-06-14;C38;Casa;Fortaleza;concluido;1;755,48;755,48
+1081;2026-05-25;C07;Eletronicos;Rio de Janeiro;concluido;4;346,23;1384,92
+1082;2026-07-01;C39;Casa;São Paulo;concluido;3;260,41;781,23
+1083;2026-08-30;C28;Beleza;Rio de Janeiro;concluido;1;235,7;235,7
+1084;2026-01-01;C03;Livros;Aracaju;concluido;1;34,53;34,53
+1085;2026-04-27;C06;Roupas;Belo Horizonte;concluido;1;318,07;318,07
+1086;2026-08-17;C36;Casa;São Paulo;canceled;2;191,31;382,62
+1087;2026-11-01;C14;Eletronicos;Belo Horizonte;concluído;3;2267,72;6803,16
+1088;2026-01-12;C10;Beleza;Fortaleza;concluído;4;72,42;289,68
+1089;2026-06-13;C26;Roupas;Feira de Santana;concluido;1;312,96;312,96
+1090;2026-07-11;C27;Beleza;Salvador;concluido;1;233,45;233,45
+1091;2026-08-08;C29;Livros;São Paulo;completed;2;72,91;145,82
+1092;2026-07-16;C25;Roupas;Fortaleza;cancelado;3;57,44;172,32
+1093;2026-04-29;C33;Beleza;Salvador;concluido;3;67,6;202,79999999999998
+1094;2026-12-07;C26;Eletronicos;Curitiba;completed;1;2120,07;2120,07
+1095;2026-04-08;C41;Casa;Salvador;concluido;3;743,13;2229,39
+1096;2026-07-16;C31;Livros;Curitiba;cancelado;3;113,43;340,29
+1097;2026-06-14;C10;Roupas;São Paulo;concluido;2;101,39;202,78
+1098;2026-01-01;C45;Livros;Rio de Janeiro;concluido;1;112,05;112,05
+1099;2026-02-03;C28;Roupas;Feira de Santana;concluido;3;188,04;564,12
+1100;2026-09-25;C01;Beleza;Belo Horizonte;concluido;3;130,87;392,61
+1101;2026-04-22;C23;Livros;Belo Horizonte;concluído;3;49,49;148,47
+1102;2026-07-11;C34;Beleza;Feira de Santana;concluído;2;168,7;337,4
+1103;2026-11-04;C38;Eletronicos;Fortaleza;cancelado;2;1611,9;3223,8
+1104;2026-02-20;C17;Livros;Rio de Janeiro;concluido;1;81,59;81,59
+1105;2026-12-06;C24;Livros;Feira de Santana;concluído;2;62,81;125,62
+1106;2026-08-23;C43;Casa;São Paulo;concluido;3;161,16;483,48
+1107;2026-04-05;C11;Beleza;Fortaleza;concluido;4;116,42;465,68
+1108;2026-07-14;C32;Casa;Feira de Santana;concluído;3;92,29;276,87
+1109;2026-01-05;C18;Esportes;Curitiba;concluido;1;346,26;346,26
+1110;2026-01-12;C26;Beleza;Feira de Santana;concluido;2;202,6;405,2
+1111;2026-03-14;C26;Eletronicos;Aracaju;concluído;4;2202,91;8811,64
+1112;2026-11-15;C17;Roupas;Rio de Janeiro;completed;1;209,25;209,25
+1113;2026-06-29;C15;Beleza;Recife;concluido;2;216,87;433,74
+1114;2026-01-14;C07;Casa;Recife;concluido;3;84,07;252,20999999999998
+1115;2026-10-01;C38;Casa;São Paulo;concluido;1;642,55;642,55
+1116;2026-01-28;C10;Eletronicos;Salvador;concluido;2;1408,04;2816,08
+1117;2026-01-25;C17;Livros;Rio de Janeiro;concluido;2;115,75;231,5
+1118;2026-04-19;C18;Esportes;Curitiba;concluído;4;374,66;1498,64
+1119;2026-08-24;C19;Roupas;Aracaju;concluido;4;222,63;890,52
+1120;2026-08-14;C45;Beleza;Belo Horizonte;cancelado;1;55,45;55,45

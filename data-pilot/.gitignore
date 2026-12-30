@@ -2,3 +2,5 @@
 __pycache__/
 *.pyc
 data/sales_clean.csv
+venv/
+.venv/
